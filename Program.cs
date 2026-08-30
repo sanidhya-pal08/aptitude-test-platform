@@ -1,4 +1,4 @@
-csharp
+
 using Aptitude_test.Models.domain_models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
