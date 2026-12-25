@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Aptitude Test Platform",
+  "name": "Aptitude Test Practice Platform",
   "colors": {
     "primary": "#16A34A"
   },
@@ -9,7 +9,33 @@
     "groups": [
       {
         "group": "Get Started",
-        "pages": ["index"]
+        "pages": [
+          "index",
+          "overview/architecture-and-roles"
+        ]
+      },
+      {
+        "group": "Core Features",
+        "pages": [
+          "features/user-dashboard",
+          "features/homepage-and-discovery",
+          "features/test-creation-and-assignment",
+          "features/test-taking-and-scoring"
+        ]
+      },
+      {
+        "group": "Question Bank & Admin",
+        "pages": [
+          "admin/categories-and-taxonomy",
+          "admin/question-qa-and-moderation"
+        ]
+      },
+      {
+        "group": "Technical Reference",
+        "pages": [
+          "reference/data-models",
+          "reference/non-functional-and-rules"
+        ]
       }
     ]
   }
